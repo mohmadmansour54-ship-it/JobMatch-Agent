@@ -1,0 +1,21 @@
+Junior AI Engineer (Student Position) - Tel Aviv
+
+We are looking for a student to join our GenAI team, 3 days a week.
+
+What you'll do:
+- Build LLM-powered features and internal AI agents
+- Develop backend services that serve our models
+- Work with retrieval pipelines over company documents
+
+Requirements:
+- Studying towards a B.Sc. in Computer Science / Software Engineering
+- Strong Python skills
+- Experience with REST APIs (FastAPI or Flask)
+- Familiarity with LLMs, prompt engineering and RAG
+- Git
+
+Advantages:
+- Docker
+- Experience with vector databases
+- PostgreSQL
+- Cloud experience (AWS or GCP)

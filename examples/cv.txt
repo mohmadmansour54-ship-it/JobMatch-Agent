@@ -1,0 +1,14 @@
+Dana Levi - Software Engineering Student
+
+Education
+B.Sc. Software Engineering, 3rd year, GPA 86
+
+Projects
+- Built a document Q&A service in Python using FastAPI, OpenAI embeddings and ChromaDB (RAG).
+- Java client-server reservation system with JavaFX and MySQL, MVC architecture.
+
+Skills
+Python, Java, SQL, FastAPI, REST APIs, Git, Linux, prompt engineering, LLMs
+
+Experience
+No professional experience yet.
